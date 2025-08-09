@@ -1,0 +1,13 @@
+{
+  "servers": {
+    "differentiation-server": {
+      "type": "stdio",
+      "command": "python",
+      "args": ["-m", "differentiation_server"],
+      "cwd": "c:\\Users\\shawn\\OneDrive\\Desktop\\diffrentiation",
+      "env": {
+        "PYTHONPATH": "c:\\Users\\shawn\\OneDrive\\Desktop\\diffrentiation\\src"
+      }
+    }
+  }
+}

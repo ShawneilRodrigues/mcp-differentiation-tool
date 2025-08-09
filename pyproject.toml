@@ -1,0 +1,22 @@
+[project]
+name = "differentiation-server"
+version = "1.0.0"
+description = "MCP server for mathematical differentiation using autograd"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "mcp>=1.12.4",
+    "autograd>=1.8.0",
+    "numpy>=1.24.0",
+    "sympy>=1.12.0"
+]
+[[project.authors]]
+name = "ShawneilAmberflux"
+email = "shawneil@amberflux.com"
+
+[build-system]
+requires = [ "hatchling",]
+build-backend = "hatchling.build"
+
+[project.scripts]
+differentiation-server = "differentiation_server:main"

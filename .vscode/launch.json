@@ -1,0 +1,31 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug Differentiation MCP Server",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "differentiation_server",
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}",
+            "env": {
+                "PYTHONPATH": "${workspaceFolder}/src"
+            },
+            "args": [],
+            "justMyCode": true
+        },
+        {
+            "name": "Run Examples",
+            "type": "debugpy", 
+            "request": "launch",
+            "program": "${workspaceFolder}/examples.py",
+            "console": "integratedTerminal",
+            "cwd": "${workspaceFolder}",
+            "env": {
+                "PYTHONPATH": "${workspaceFolder}/src"
+            },
+            "args": [],
+            "justMyCode": true
+        }
+    ]
+}
